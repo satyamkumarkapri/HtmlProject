@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="stylecourse.css" />
+  <script src="https://kit.fontawesome.com/a2d9d6e0b9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="glass">
+    <h1><i class="fas fa-user-shield"></i> Admin Panel</h1>
+    <button id="darkModeToggle"><i class="fas fa-moon"></i></button>
+  </header>
+
+  <section class="section glass fade-in">
+    <h2>Manage Courses</h2>
+    <div class="form-container">
+      <input type="text" id="courseName" placeholder="Course Name" />
+      <input type="text" id="courseCategory" placeholder="Category" />
+      <input type="text" id="courseTime" placeholder="Course Time (e.g. Mon 10AM)" />
+      <button onclick="addCourse()">Add Course</button>
+    </div>
+    <ul id="courseList"></ul>
+  </section>
+
+  <!-- Approval Section -->
+  <section class="section glass fade-in">
+    <h2>📖 Pending Book Requests</h2>
+    <ul id="adminRequestList"></ul>
+  </section>
+
+  <button class="back-btn" onclick="navigateTo('index.html')">⬅ Back to Home</button>
+
+  <footer class="glass">
+    <p>© 2025 B.Tech CSE Course Portal</p>
+  </footer>
+
+  <script src="scriptcourse.js"></script>
+</body>
+</html>

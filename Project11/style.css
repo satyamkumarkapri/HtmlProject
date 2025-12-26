@@ -1,0 +1,98 @@
+/* ⭐ BACKGROUND STAR EFFECT */
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+  font-family: Arial;
+  color: white;
+}
+
+.stars {
+  width: 2px;
+  height: 2px;
+  background: transparent;
+  position: fixed;
+  animation: starAnim 50s linear infinite;
+  box-shadow:
+    300px 200px white, 500px 400px #bbb, 800px 100px #ddd,
+    1200px 600px white, 900px 300px #999, 200px 700px #aaa;
+}
+
+@keyframes starAnim {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-2000px); }
+}
+
+/* 💧 LIQUID GLASS CARD */
+.glass-card {
+  width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.1);
+  animation: dropIn 1s ease;
+  text-align: center;
+}
+
+@keyframes dropIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 12px 20px;
+  border: none;
+  background: #00c3ff;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #009bd1;
+  transform: scale(1.05);
+}
+
+/* Fade animation */
+.fade {
+  animation: fadeIn 0.8s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Media Queries for responsiveness */
+@media(max-width: 500px) {
+  .glass-card {
+    width: 90%;
+    margin-top: 40px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+}

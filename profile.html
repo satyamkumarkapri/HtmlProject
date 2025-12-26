@@ -1,0 +1,254 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satyam Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  
+<script src="login.js"></script>
+<script>
+  protectPage();
+</script>
+
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Satyam Profile</h1>
+    <nav>
+      <a href="./Profile.html">Home</a>
+      <a href="./AboutMe.html">About</a>
+      <a href="./Interest.html">Interest</a>
+      <a href="./Contact.html">Contact</a>
+      <button onclick="logout()" style="
+      background:#c62828; 
+      color:white; 
+      padding:10px 20px; 
+      border:none; 
+      border-radius:8px; 
+      cursor:pointer;
+     ">
+  Logout
+</button>
+
+    </nav>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+    <!-- SIDEBAR -->
+    <aside id="sidebar">
+      <h2>Explore Sections</h2>
+      <ul>
+        <li onclick="openSection(1)">Project 1</li>
+        <li onclick="openSection(2)">Project 2</li>
+        <li onclick="openSection(3)">Project 3</li>
+        <li onclick="openSection(4)">Project 4</li>
+        <li onclick="openSection(5)">Project 5</li>
+        <li onclick="openSection(6)">Project 6</li>
+        <li onclick="openSection(7)">Project 7</li>
+        <li onclick="openSection(8)">Project 8</li>
+        <li onclick="openSection(9)">Project 9</li>
+        <li onclick="openSection(10)">Project 10</li>
+        <li onclick="openSection(11)">Project 11</li>
+        <li onclick="openSection(12)">Project 12</li>
+       
+      </ul>
+    </aside>
+
+    <!-- CONTENT AREA -->
+    <!-- 🌟 ABOUT ME SECTION -->
+<section id="content">
+      <h2>Welcome to Profile!</h2>
+      <p>Discover our programs, people, and purpose. Select a section from the left to learn more.</p>
+
+      <!-- Profile & Bio -->
+      <div class="profile-card">
+        <img src="./Skk.jpeg" alt="Student Profile">
+        <div class="profile-info">
+          <h3>👨‍🎓 Student Profile</h3>
+          <p><strong>Name:</strong> Satyam Kumar Kapri</p>
+          <p><strong>Department:</strong> CSE</p>
+          <p><strong>Year:</strong> 1st Year</p>
+          <p><strong>Interests:</strong> AI, ML, and Business</p>
+        </div>
+      </div>
+
+      <div class="bio">
+        <h3>📝 Bio</h3>
+        <p>
+         Hello! I’m Satyam Kumar Kapri, a first-year B.Tech student specializing in Computer Science and Engineering at KL University. 
+         I’m enthusiastic about exploring how technology and innovation can solve real-world problems. Coming from a business-oriented family, 
+         I’ve always been inspired by the intersection of technology and management.
+        </p>
+      </div>
+      <div class="bio">
+        <h3>📝 Interest </h3>
+        <p>
+          While I’m currently focused on enhancing my technical skills in programming and computing,
+          I also aspire to understand the broader aspects of business operations and leadership.
+           In the future, I plan to pursue an MBA to combine my technical foundation with strategic decision-making and entrepreneurial
+            insight — with the ultimate goal of leading impactful ventures that bridge tech and business.
+        </p>
+      </div>
+    </section>
+    <!-- SECTION AREA -->
+    
+      <!-- 12 sections with 3 tabs -->
+      <!-- Example template; all others follow same pattern -->
+      <div class="section" id="section1">
+        <h2>Project 1</h2>
+          <div class="tabs">
+         <button onclick="window.location.href='P1.html'">Project 1</button>
+         </div>
+
+
+        <button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+      <div class="section" id="section2">
+        <h2>Project 2</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='P2.html'">Project 2</button>
+
+        
+        </div>
+        <button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <div class="section" id="section3">
+        <h2>Project 3</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='P3.html'">Project 3</button>   
+      </div>
+        <button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <!-- Sections 4–12 (same pattern) -->
+     
+      
+      <div class="section" id="section4"><h2>Project 4</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='P4.html'">Project 4</button>
+         
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+      <div class="section" id="section5"><h2>Project 5</h2>
+        <div class="tabs">
+         <button onclick="window.location.href='P5.html'">Project 5</button>
+          
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <div class="section" id="section6"><h2>Project 6</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='P6.html'">Project 6</button>
+         
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <div class="section" id="section7"><h2>Project 7</h2>
+        <div class="tabs">
+         <button onclick="window.location.href='P7.html'">Project 7</button>
+          
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <div class="section" id="section8"><h2>Project 8</h2>
+        <div class="tabs">
+         <button onclick="window.location.href='P8.html'">Project 8</button>
+         
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <div class="section" id="section9"><h2>Project 9</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='travel.html'">Project 9</button>
+         
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+
+      <div class="section" id="section10"><h2>Project 10</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='P10.html'">Project 10</button>
+          
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+      <div class="section" id="section11"><h2>Project 11</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='Project11'">Project 11</button>
+          
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+      <div class="section" id="section12"><h2>Project 12</h2>
+        <div class="tabs">
+          <button onclick="window.location.href='P12.html'">Project 12</button>
+          
+        </div><button class="back" onclick="goBack()">← Go Back</button>
+      </div>
+      
+
+    </div>
+  </div>
+
+  <!-- SLIDE VIEW -->
+  <div id="slide-view">
+  <div class="slide-content">
+    <h2 id="slide-title"></h2>
+    <p id="slide-description"></p>
+    <a id="slide-link" href="#" target="_blank" class="slide-link">Visit Page</a>
+    <button class="back" onclick="closeSlide()">← Back to Section</button>
+  </div>
+</div>
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h3>About Satyam Profile</h3>
+        <p>Satyam values continuous learning, creativity, and problem-solving, aiming to make meaningful contributions in both the tech and business sectors.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="./Explore.html">Explore</a></li>
+          
+          <li><a href="./Ideas.html">Ideas</a></li>
+          <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+      </div>
+         <div>
+        <h3>Connect With Us</h3>
+        <div class="social-icons">
+  <a href="https://www.facebook.com/share/1A8peqc4UP/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+  </a>
+  <a href="https://www.snapchat.com/add/satyamkapri17?share_id=hjKbFNqYvic&locale=en-US" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/snapchat.svg" alt="Snapchat">
+  </a>
+  <a href="https://www.instagram.com/btw_its._satyam?igsh=c2VmYmN2MHBnemVq" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+  </a>
+  <a href="https://www.linkedin.com/in/satyamkumarkapri" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+  </a>
+  <a href="https://t.me/satyamkapri" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" alt="telegram">
+  </a>
+</div>
+
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 SATYAM PROFILE | Built By Satyam </div>
+  </footer>
+<script src="login.js"></script>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
+  

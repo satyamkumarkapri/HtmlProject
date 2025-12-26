@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration Wizard</title>
+  <link rel="stylesheet" href="styles3.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <canvas id="confetti"></canvas>
+
+  <div class="wrapper" id="mainWrapper">
+    <div class="header"><h2>Community Event 2025</h2></div>
+    <div class="progress-container">
+      <div class="progress-bar" id="progress"></div>
+    </div>
+
+    <form class="form-container" id="multiForm">
+      <!-- PAGE 1 -->
+      <div class="page active">
+        <h3>Personal Information</h3>
+        <div class="form-grid">
+          <div>
+            <label class="field"><i class="fa-solid fa-user"></i> Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+          </div>
+          <div>
+            <label class="field"><i class="fa-solid fa-envelope"></i> Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+          </div>
+          <div>
+            <label class="field"><i class="fa-solid fa-phone"></i> Phone Number</label>
+            <input type="text" placeholder="Enter your phone number">
+          </div>
+        </div>
+        <div class="btns">
+          <span></span>
+          <button type="button" id="next1">Next <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- PAGE 2 -->
+      <div class="page">
+        <h3>Event Details</h3>
+        <div class="form-grid">
+          <div>
+            <label class="field"><i class="fa-solid fa-calendar"></i> Select Event</label>
+            <select required>
+              <option value="">-- Choose an event --</option>
+              <option>Web Development Workshop</option>
+              <option>Tech Seminar</option>
+              <option>Hackathon</option>
+            </select>
+          </div>
+          <div>
+            <label class="field"><i class="fa-solid fa-clock"></i> Preferred Time</label>
+            <select>
+              <option>Morning Session</option>
+              <option>Afternoon Session</option>
+              <option>Evening Session</option>
+            </select>
+          </div>
+        </div>
+        <div class="btns">
+          <button type="button" id="prev2"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button type="button" id="next2">Next <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- PAGE 3 -->
+      <div class="page">
+        <h3>Preferences</h3>
+        <div class="checkbox-group">
+          <label><input type="checkbox"> Receive event updates</label>
+          <label><input type="checkbox"> Volunteer for setup</label>
+          <label><input type="checkbox"> Join newsletter</label>
+        </div>
+        <div class="btns">
+          <button type="button" id="prev3"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i> Submit</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script src="script3.js"></script>
+</body>
+</html>

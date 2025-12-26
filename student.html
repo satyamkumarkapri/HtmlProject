@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="stylecourse.css" />
+  <script src="https://kit.fontawesome.com/a2d9d6e0b9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="glass">
+    <h1><i class="fas fa-user-graduate"></i> Student Portal</h1>
+    <button id="darkModeToggle"><i class="fas fa-moon"></i></button>
+  </header>
+
+  <section class="section glass fade-in">
+    <h2>🎓 Register for Courses</h2>
+    <div class="form-container">
+      <select id="availableCourses"></select>
+      <button onclick="registerCourse()">Register</button>
+    </div>
+    <h3>Your Registered Courses</h3>
+    <ul id="studentSchedule"></ul>
+  </section>
+
+  <section class="section glass fade-in">
+    <h2>🗓 Generate Weekly Timetable</h2>
+    <button onclick="generateTimetable()">Create Timetable</button>
+    <div id="timetableContainer" class="timetable"></div>
+  </section>
+
+  <!-- Book Request Section -->
+  <section class="section glass fade-in">
+    <h2>📚 Library Book Request</h2>
+    <div class="form-container">
+      <input type="text" id="studentId" placeholder="Enter Student ID" />
+      <select id="bookSelect"></select>
+      <button onclick="requestBook()">Request Book</button>
+    </div>
+
+    <h3>Pending Requests</h3>
+    <ul id="pendingRequests"></ul>
+
+    <h3>Approved / Issued Books</h3>
+    <ul id="issuedBooks"></ul>
+  </section>
+
+  <button class="back-btn" onclick="navigateTo('index.html')">⬅ Back to Home</button>
+
+  <footer class="glass">
+    <p>© 2025 B.Tech CSE Course Portal</p>
+  </footer>
+
+  <script src="scriptcourse.js"></script>
+</body>
+</html>

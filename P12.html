@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopZone - Glass UI</title>
+    <link rel="stylesheet" href="styles12.css">
+</head>
+
+<body>
+
+<header class="glass">
+    <h1>ShopZone</h1>
+
+    <nav>
+        <a onclick="navigate('home')">Home</a>
+        <a onclick="navigate('cart')">Cart 🛒</a>
+        <a onclick="navigate('checkout')">Checkout</a>
+    </nav>
+
+    <button id="themeToggle">🌙</button>
+</header>
+
+<div id="toastContainer"></div>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+    <h2 class="title">✨ Trending Products</h2>
+
+    <input type="text" id="searchInput" placeholder="Search products..." class="search glass">
+
+    <div id="productList" class="products"></div>
+</section>
+
+<!-- CART PAGE -->
+<section id="cart">
+    <h2 class="title">🛒 Your Cart</h2>
+
+    <div class="cart-box glass">
+        <div id="cartItems"></div>
+
+        <h3>Discount: ₹ <span id="discountAmount">0</span></h3>
+        <h2>Total: ₹ <span id="grandTotal">0</span></h2>
+
+        <input type="text" id="couponInput" placeholder="Enter Coupon Code" class="glass input">
+
+        <button class="glass btn" onclick="applyCoupon()">Apply Coupon</button>
+        <button class="glass btn" onclick="proceedCheckout()">Proceed to Checkout</button>
+    </div>
+</section>
+
+<!-- CHECKOUT PAGE -->
+<section id="checkout">
+    <div class="checkout glass">
+        <h1>🎉 Checkout Successful</h1>
+        <p>Thank you for shopping with us!</p>
+    </div>
+</section>
+
+<script src="script12.js"></script>
+</body>
+</html>

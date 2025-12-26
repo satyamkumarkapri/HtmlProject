@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incredible India Travel Blog</title>
+  <link rel="stylesheet" href="styletravel.css">
+</head>
+<body>
+
+<header>
+  <h1 class="neon">Incredible India Travel Blog</h1>
+  <div class="header-btns">
+    <button id="themeToggle">🌙</button>
+  </div>
+</header>
+
+<section class="home-container glass">
+  <input type="text" id="searchInput" placeholder="Search cities…" onkeyup="searchCity()">
+  <h2>Select a City to Explore</h2>
+  <div class="city-grid">
+    <div class="city-card" onclick="showCity('delhi')">
+      <img src="https://images.contentstack.io/v3/assets/blt06f605a34f1194ff/bltc37de1b4f24837f6/67495fa91621f659776e7a40/iStock-1025313432-2-EDITED-Header_Mobile.jpg?fit=crop&disable=upscale&auto=webp&quality=60&crop=smart" alt="Delhi">
+      <h3>Delhi</h3>
+    </div>
+    <div class="city-card" onclick="showCity('mumbai')">
+      <img src="https://acko-cms.ackoassets.com/Best_place_to_visit_mumbai_94f91eae5c.jpg" alt="Mumbai">
+      <h3>Mumbai</h3>
+    </div>
+    <div class="city-card" onclick="showCity('jaipur')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQxG0hBD_DRg1Dy4txRpMvC1o1TSdTc_UQCg&s" alt="Jaipur">
+      <h3>Jaipur</h3>
+    </div>
+    <div class="city-card" onclick="showCity('bangalore')">
+      <img src="https://s7ap1.scene7.com/is/image/incredibleindia/vidhana-soudha-bangalore-karnataka-hero?qlt=82&ts=1742199603184" alt="Bangalore">
+      <h3>Bangalore</h3>
+    </div>
+    <div class="city-card" onclick="showCity('chennai')">
+      <img src="https://c.ndtvimg.com/gws/ms/top-8-places-to-visit-in-chennai/assets/5.jpeg?1737971702" alt="Chennai">
+      <h3>Chennai</h3>
+    </div>
+    <div class="city-card" onclick="showCity('goa')">
+      <img src="https://goa-tourism.org.in/images/places-to-visit/headers/vagator-beach-goa-entry-fee-timings-holidays-reviews-header.jpg" alt="Goa">
+      <h3>Goa</h3>
+    </div>
+    <div class="city-card" onclick="showCity('hyderabad')">
+      <img src="https://www.rentomojo.com/blog/wp-content/uploads/2024/10/best-places-to-visit-in-hyderabad.jpg" alt="Hyderabad">
+      <h3>Hyderabad</h3>
+    </div>
+  </div>
+</section>
+
+<!-- City Sections -->
+
+<!-- Agra & Kolkata sections are as before (not repeated here) -->
+
+<section id="delhi" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('delhi')">⬅ Back</button>
+  <h1 class="city-title">Delhi</h1>
+  <img class="city-banner" src="https://assets.thepackersmovers.com/images/city/delhi-city-information.jpg" alt="Delhi Banner">
+  <div class="city-content glass">
+    <div class="info-box">
+      <h2>Red Fort</h2>
+      <img src="https://media1.thrillophilia.com/filestore/8ktkmwu0uipqagwxbn8a8gqo9h2q_shutterstock_418380280.jpg?w=400&dpr=2" alt="Red Fort">
+      <p>Historic Mughal fort in Old Delhi, built by Shah Jahan in 1638. :contentReference[oaicite:7]{index=7}</p>
+    </div>
+    <div class="info-box">
+      <h2>Qutub Minar</h2>
+      <img src="https://s7ap1.scene7.com/is/image/incredibleindia/qutab-minar-delhi-attr-hero?qlt=82&ts=1742169673469" alt="Qutub Minar">
+      <p>Tallest brick minaret in India, part of a UNESCO World Heritage site. :contentReference[oaicite:8]{index=8}</p>
+    </div>
+    <div class="info-box">
+      <h2>Famous Food – Delhi Street Chaat</h2>
+      <img src="https://imgcdn.floweraura.com/famous-food-of-delhi.jpg" alt="Delhi Street Chaat">
+      <p>Spicy and tangy street‑food like pani puri, aloo tikki and more in Delhi’s markets.</p>
+    </div>
+    <div id="weather-delhi" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>October to March for pleasant weather.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mumbai" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('mumbai')">⬅ Back</button>
+  <h1 class="city-title">Mumbai</h1>
+  <img class="city-banner" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/07/1b/c8/df.jpg">
+    <div class="info-box">
+      <h2>Gateway of India</h2>
+      <img src="https://www.fabhotels.com/blog/wp-content/uploads/2019/05/Gateway-Of-India_600-1.jpg" alt="Gateway of India">
+      <p>Iconic arch monument built during British era on Mumbai’s waterfront.</p>
+    </div>
+    <div class="info-box">
+      <h2>Marine Drive</h2>
+      <img src="https://static.toiimg.com/photo/53498552.cms" alt="Marine Drive">
+      <p>Scenic coastline “Queen’s Necklace” lit at night along the Arabian Sea.</p>
+    </div>
+    <div class="info-box">
+      <h2>Famous Food – Vada Pav & Bhel Puri</h2>
+      <img src="https://blogs.havemony.com/wp-content/uploads/2025/07/mumbai-street-foods.jpg" alt="Vada Pav">
+      <p>Street‑food staples of Mumbai: vada pav, bhel puri, enjoyed by locals and travellers alike. :contentReference[oaicite:9]{index=9}</p>
+    </div>
+    <div id="weather-mumbai" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>November to February for comfortable coastal climate.</p>
+    </div>
+  </div>
+</section>
+
+<section id="jaipur" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('jaipur')">⬅ Back</button>
+  <h1 class="city-title">Jaipur</h1>
+  <img class="city-banner" src="https://www.fabhotels.com/blog/wp-content/uploads/2019/04/Things-to-Do-in-Jaipur_600x400.jpg" alt="Jaipur Banner">
+  <div class="city-content glass">
+    <div class="info-box">
+      <h2>Amer Fort</h2>
+      <img src="https://hblimg.mmtcdn.com/content/hubble/img/jaipur/mmt/activities/m_activities_amber_fort_2_l_436_573.jpg" alt="Amer Fort">
+      <p>Hill‑fort palace of the Rajput kings, known for its artistic Hindu design.</p>
+    </div>
+    <div class="info-box">
+      <h2>Hawa Mahal</h2>
+      <img src="https://cdn.britannica.com/25/242225-050-72142DF7/Front-facade-of-Palace-of-the-Winds-Hawa-Mahal-Jaipur-Rajasthan-India.jpg" alt="Hawa Mahal">
+      <p>“Palace of Winds” with its unique façade full of windows for royal women. :contentReference[oaicite:10]{index=10}</p>
+    </div>
+    <div class="info‑box">
+      <h2>Famous Food – Dal Baati Churma</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpifapjRd7RQSkOCSj8OIFEK_OPs2kkCxHVg&s" alt="Dal Baati Churma">
+      <p>Traditional Rajasthani cuisine with baked baati, spicy dal and sweet churma.</p>
+    </div>
+    <div id="weather‑jaipur" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>October to March for comfortable desert climate.</p>
+    </div>
+  </div>
+</section>
+
+<section id="bangalore" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('bangalore')">⬅ Back</button>
+  <h1 class="city-title">Bangalore</h1>
+  <img class="city-banner" src="https://img.staticmb.com/mbcontent/images/crop/uploads/2023/4/Bangalore-inner-road_0_1200.jpg" alt="Bangalore Banner">
+  <div class="city-content glass">
+    <div class="info-box">
+      <h2>Lalbagh Botanical Garden</h2>
+      <img src="https://organikos.net/wp-content/uploads/2014/04/lalbagh.jpg" alt="Lalbagh Garden">
+      <p>Historic botanical garden established during British rule, featuring a glass‑house and tropical species.</p>
+    </div>
+    <div class="info-box">
+      <h2>Cubbon Park</h2>
+      <img src="https://www.janausp.org/wp-content/uploads/2019/10/3.jpg" alt="Cubbon Park">
+      <p>Large green lung in the heart of Bengaluru with trees, trails and cultural buildings.</p>
+    </div>
+    <div class="info-box">
+      <h2>Famous Food – Masala Dosa</h2>
+      <img src="https://static.toiimg.com/photo/106352058.cms" alt="Masala Dosa">
+      <p>Crispy fermented rice pancake filled with spiced potato – South India’s iconic dish, loved in Bangalore as well.</p>
+    </div>
+    <div id="weather‑bangalore" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>October to February for pleasant weather.</p>
+    </div>
+  </div>
+</section>
+
+<section id="chennai" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('chennai')">⬅ Back</button>
+  <h1 class="city-title">Chennai</h1>
+  <img class="city-banner" src="https://www.fabhotels.com/blog/wp-content/uploads/2018/09/places-vist-in-Chennai-600.jpg" alt="Chennai Banner">
+  <div class="city-content glass">
+    <div class="info-box">
+      <h2>Marina Beach</h2>
+      <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/f3/f6/39/marina-beach.jpg?w=900&h=-1&s=1" alt="Marina Beach">
+      <p>One of the longest urban beaches in Asia, a go‑to for sunset views in Chennai.</p>
+    </div>
+    <div class="info-box">
+      <h2>Kapaleeshwarar Temple</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Kapaleeswarar1.jpg" alt="Kapaleeshwarar Temple">
+      <p>Ancient Dravidian style temple dedicated to Lord Shiva, located in Mylapore.</p>
+    </div>
+    <div class="info-box">
+      <h2>Famous Food – Idli & Dosa</h2>
+      <img src="https://www.colive.com/blog/wp-content/uploads/2024/01/Untitled-design-56.png" alt="Idli & Dosa">
+      <p>Steamed rice cakes (idli) and crispy dosa – staple of South Indian breakfasts and meals in Chennai.</p>
+    </div>
+    <div id="weather‑chennai" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>November to February for cooler coastal weather.</p>
+    </div>
+  </div>
+</section>
+
+<section id="goa" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('goa')">⬅ Back</button>
+  <h1 class="city-title">Goa</h1>
+  <img class="city-banner" src="https://goa-tourism.org.in/images/places-to-visit/headers/vagator-beach-goa-entry-fee-timings-holidays-reviews-header.jpg" alt="Goa Banner">
+  <div class="city-content glass">
+    <div class="info-box">
+      <h2>Vagator Beach</h2>
+      <img src="https://goaplans.com/wp-content/uploads/2024/02/Goa-tour.webp" alt="Vagator Beach">
+      <p>Beautiful cliff‑fringed beach on Goa’s north coast, perfect for sunset and leisure.</p>
+    </div>
+    <div class="info-box">
+      <h2>Basilica of Bom Jesus</h2>
+      <img src="https://cdn.britannica.com/10/252410-050-CE919B39/basilica-born-jesus-borea-jezuchi-bajilika-old-goa-india.jpg" alt="Basilica of Bom Jesus">
+      <p>17th‑century church in Old Goa, UNESCO site and pilgrimage location.​</p>
+    </div>
+    <div class="info-box">
+      <h2>Famous Food – Goan Fish Curry</h2>
+      <img src="https://stewwithsaba.com/wp-content/uploads/2024/05/IMG_4409-edited-500x375.jpg?crop=1" alt="Goan Fish Curry">
+      <p>Spicy and tangy fish curry cooked in Goan style coconut and kokum base – a true taste of Goa.</p>
+    </div>
+    <div id="weather‑goa" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>November to February for beach weather and festivals.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hyderabad" class="city-section" style="display:none;">
+  <button class="back-btn" onclick="hideCity('hyderabad')">⬅ Back</button>
+  <h1 class="city-title">Hyderabad</h1>
+  <img class="city-banner" src="https://hyderabadtourpackage.in/images/places-to-visit/golconda-fort-hyderabad-entryfee-timings-tour-package-small.jpg" alt="Hyderabad Banner">
+  <div class="city-content glass">
+    <div class="info-box">
+      <h2>Charminar</h2>
+      <img src="https://static.toiimg.com/thumb/msid-94144996,width-1280,height-720,imgsize-100506,resizemode-72,overlay-toi_sw,pt-32,y_pad-40/photo.jpg" alt="Charminar">
+      <p>Iconic 16th‑century monument in Old Hyderabad, symbol of the city.</p>
+    </div>
+    <div class="info-box">
+      <h2>Golconda Fort</h2>
+      <img src="https://s7ap1.scene7.com/is/image/incredibleindia/golconda-fort-hyderabad-secunderabad-telangana-3-musthead-hero?qlt=82&ts=1742197014098" alt="Golconda Fort">
+      <p>Massive fortified citadel known for its acoustics and diamond‑market history.</p>
+    </div>
+    <div class="info-box">
+      <h2>Famous Food – Hyderabadi Biryani</h2>
+      <img src="https://blog.swiggy.com/wp-content/uploads/2024/02/Hyderabadi-Biryani-1024x538.jpg" alt="Hyderabadi Biryani">
+      <p>World‑famous biryani cooked with fragrant rice, spices and meat – Hyderabad’s culinary pride.</p>
+    </div>
+    <div id="weather‑hyderabad" class="info-box"></div>
+    <div class="info-box">
+      <h2>Best Time to Visit</h2>
+      <p>October to February for comfortable inland climate.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Incredible India Travel Blog | Designed with ❤️</p>
+</footer>
+
+<script src="scripttravel.js"></script>
+</body>
+</html>

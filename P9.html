@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Explorer Ultra</title>
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <link rel="stylesheet" href="styles9.css">
+</head>
+
+<body>
+
+<header>
+    <h1>✈️ Travel Explorer Ultra</h1>
+    <button id="darkToggle">🌙</button>
+</header>
+
+<div class="main-layout">
+
+    <!-- Bookmark Sidebar -->
+    <aside class="sidebar">
+        <h2>⭐ Bookmarks</h2>
+        <ul id="bookmarkList"></ul>
+    </aside>
+
+    <!-- Main Content -->
+    <section class="content">
+
+        <!-- Search + Country -->
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search places">
+            <select id="countrySelect">
+                <option value="all">Select Country</option>
+            </select>
+        </div>
+
+        <!-- Weather -->
+        <div id="weatherBox" class="weather-box"></div>
+
+        <!-- Map -->
+        <h2>🌍 Map View</h2>
+        <div id="map"></div>
+
+        <!-- Destinations -->
+        <h2>Popular Destinations</h2>
+        <div id="destinations" class="destinations"></div>
+        <button id="loadMoreBtn" class="load-more-btn">Load More</button>
+
+        <!-- Trip Planner -->
+        <h2>📝 Trip Planner</h2>
+        <div class="planner">
+            <input type="text" id="tripInput" placeholder="Add place">
+            <button id="addTripBtn">Add</button>
+            <ul id="tripList"></ul>
+        </div>
+
+        <!-- Flight -->
+        <h2>💸 Flight Price Checker</h2>
+        <div class="flight-box">
+            <input type="text" id="fromCity" placeholder="From">
+            <input type="text" id="toCity" placeholder="To">
+            <button id="checkFlightBtn">Check Price</button>
+        </div>
+        <div id="flightResult"></div>
+
+    </section>
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script9.js"></script>
+
+</body>
+</html>

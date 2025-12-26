@@ -1,0 +1,189 @@
+/* ---------- GENERAL RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  transition: 0.4s ease;
+}
+
+:root {
+  --bg: linear-gradient(135deg, #8ab6ff, #d6e4ff);
+  --glass-bg: rgba(255, 255, 255, 0.25);
+  --text: #000000;
+  --button-bg: #4a6cf7;
+  --button-bg-hover: #3e5be0;
+}
+
+body.dark {
+  --bg: #0f0f0f;
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --text: #ffffff;
+  --button-bg: #1e90ff;
+  --button-bg-hover: #1876d1;
+}
+
+/* ---------- DARK MODE BUTTON ---------- */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--glass-bg);
+  border: none;
+  padding: 10px 15px;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* ---------- MAIN GLASS CARD ---------- */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  padding: 30px;
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 15px;
+  color: #000;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--button-bg);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+button:hover {
+  background: var(--button-bg-hover);
+}
+
+.hidden { display: none !important; }
+
+/* ---------- LINKS ---------- */
+.links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.links a {
+  color: #0033cc;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ---------- OTP BOX ---------- */
+.otp-box {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+.otp-box input {
+  width: 55px;
+  height: 55px;
+  text-align: center;
+  border-radius: 12px;
+  font-size: 22px;
+  border: none;
+  background: rgba(255, 255, 255, 0.8);
+  transition: 0.2s;
+}
+.otp-box input:focus {
+  outline: 2px solid #4a6cf7;
+  transform: scale(1.1);
+}
+
+/* ---------- SHAKE ANIMATION ---------- */
+.shake {
+  animation: shakeAnim 0.3s ease;
+}
+@keyframes shakeAnim {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+  75% { transform: translateX(-3px); }
+}
+
+/* ---------- TOAST ---------- */
+#toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 15px;
+  font-size: 16px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.4s;
+}
+#toast.show {
+  opacity: 1;
+  pointer-events: auto;
+  bottom: 50px;
+}
+
+/* ---------- ANIMATIONS ---------- */
+.fade-in { animation: fadeIn 0.8s ease; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; }
+}
+
+.slide-down { animation: slideDown 0.7s ease; }
+@keyframes slideDown {
+  from { transform: translateY(-25px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 480px) {
+  .glass-card { padding: 20px; }
+  .otp-box input {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+  }
+  .theme-toggle {
+    font-size: 16px;
+    padding: 7px 10px;
+  }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conditional Greeting</title>
+
+  <link rel="stylesheet" href="style6.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <h1 class="title">✨ Personalized Greeting ✨</h1>
+
+    <div class="input-box">
+      <input type="text" id="nameInput" placeholder="Enter your name..." />
+      <select id="moodInput">
+        <option value="">Choose your mood...</option>
+        <option value="happy">😊 Happy</option>
+        <option value="sad">😢 Sad</option>
+        <option value="excited">🤩 Excited</option>
+        <option value="tired">😴 Tired</option>
+      </select>
+
+      <button onclick="generateGreeting()">Show Greeting</button>
+    </div>
+
+    <div id="greetingMessage" class="greeting hidden"></div>
+  </div>
+
+  <script src="script6.js"></script>
+</body>
+</html>

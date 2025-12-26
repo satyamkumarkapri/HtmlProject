@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Satyam Company</title>
+    <link rel="stylesheet" href="styleus.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>About Us</h1>
+    <p>Learn more about our company, mission, and team</p>
+</header>
+
+<section class="about-section">
+    <h2>Our Story</h2>
+    <p>We are a forward-thinking company dedicated to delivering high-quality solutions that empower our clients and make a positive impact on society. Founded in 20XX, we have consistently strived for innovation, excellence, and customer satisfaction.</p>
+
+    <div class="mission-vision">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>To provide reliable and innovative solutions that enhance the daily lives of our customers while fostering sustainable growth.</p>
+        </div>
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>To be recognized as a global leader in our industry, known for our commitment to excellence, integrity, and community impact.</p>
+        </div>
+    </div>
+</section>
+
+<section class="team">
+    <h2>Meet Our Team</h2>
+    <div class="team-members">
+        <div class="member">
+            <img src="Skk.jpeg" alt="Satyam">
+            <div class="member-info">
+                <h4>Satyam</h4>
+                <p>CEO & Founder</p>
+            </div>
+        </div>
+        <div class="member">
+            <img src="Skk.jpeg" alt="Satyam">
+            <div class="member-info">
+                <h4>Satyam</h4>
+                <p>CTO</p>
+            </div>
+        </div>
+        <div class="member">
+            <img src="Skk.jpeg" alt="Satyam">
+            <div class="member-info">
+                <h4>Satyam</h4>
+                <p>Head of Marketing</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section">
+    <a href="./Contact.html" class="contact-btn">Contact Us</a>
+</section>
+
+<footer id="contact">
+    <p>Contact us: info@satyamcompany.com | +1 234 567 890</p>
+    <p>
+        <a href="https://www.facebook.com/share/1A8peqc4UP/">Facebook</a> | 
+        <a href="https://www.instagram.com/btw_its._satyam?igsh=c2VmYmN2MHBnemVq">Instagram</a> | 
+        <a href="https://www.linkedin.com/in/satyam-kumar-kapri-44436a277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+    </p>
+    <p>&copy; 2025 Satyam Company. All rights reserved.</p>
+</footer>
+
+<script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>

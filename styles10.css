@@ -1,0 +1,237 @@
+/* ----------- Global Styles -------------- */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.theme-btn {
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+/* ----------- Glass Effect -------------- */
+.glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* ----------- Input Box -------------- */
+.input-section {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.input-section input {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px 0 0 10px;
+    border: none;
+    outline: none;
+}
+
+.input-section button {
+    width: 60px;
+    border: none;
+    background: #00ffb3;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* ----------- Filters -------------- */
+.filters {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn.active {
+    background: #00ffb3;
+    color: black;
+}
+
+/* ----------- Task List -------------- */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin: 10px 0;
+    background: rgba(255,255,255,0.15);
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.task-list li:hover {
+    transform: translateX(5px);
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Icons */
+.task-actions i {
+    margin-left: 12px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* ----------- API Section -------------- */
+.api-section {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.api-btn {
+    background: #00ffb3;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.api-box {
+    margin-top: 15px;
+    padding: 20px;
+    min-height: 80px;
+}
+
+/* ----------- Modal -------------- */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.modal-actions {
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.green { background: #00ffb3; }
+.red { background: tomato; }
+
+/* -------- Error Popup --------- */
+.error-popup {
+    position: fixed;
+    bottom: 20px;
+    right: -300px;
+    background: red;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.error-popup.show {
+    right: 20px;
+}
+
+/* -------- Dark Mode ----------- */
+body.dark {
+    background: #1e1e1e;
+}
+body.dark .glass {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* same base styling as before… keeping it clean */
+
+/* priority badges */
+.priority-high {
+    color: #ff3b3b;
+    font-weight: bold;
+}
+.priority-medium {
+    color: #ff9500;
+    font-weight: bold;
+}
+.priority-low {
+    color: #00d97e;
+    font-weight: bold;
+}
+
+/* category label */
+.category-tag {
+    background: rgba(255,255,255,0.2);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+/* Dragging Style */
+.dragging {
+    opacity: 0.5;
+    transform: scale(0.95);
+}
+
+/* Search Bar */
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    font-size: 15px;
+    margin-bottom: 15px;
+}

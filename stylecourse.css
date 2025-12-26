@@ -1,0 +1,536 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --bg: linear-gradient(135deg, #89f7fe, #66a6ff);
+  --card-bg: rgba(255, 255, 255, 0.15);
+  --text: #111;
+  --primary: #007bff;
+  --blur: 20px;
+}
+
+body.dark {
+  --bg: linear-gradient(135deg, #1e1e1e, #121212);
+  --card-bg: rgba(40, 40, 40, 0.35);
+  --text: #f1f1f1;
+  --primary: #66b2ff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.5s ease;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  color: white;
+  backdrop-filter: blur(15px);
+  background: rgba(0, 0, 0, 0.25);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+}
+
+#darkModeToggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+#darkModeToggle:hover {
+  transform: rotate(20deg);
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 3rem;
+}
+
+.glass {
+  background: var(--card-bg);
+  backdrop-filter: blur(var(--blur));
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+}
+
+.card {
+  width: 300px;
+  padding: 2rem;
+  text-align: center;
+  animation: fadeIn 0.7s ease;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card i {
+  font-size: 3rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.4);
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: #0056b3;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.8);
+}
+
+.section {
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  padding: 2rem;
+}
+
+.form-container {
+  margin-bottom: 1rem;
+}
+
+input, select {
+  padding: 0.6rem;
+  margin: 0.3rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text);
+  width: 180px;
+  outline: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: white;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.25);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.fade-in {
+  animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  margin: 2rem auto;
+  max-width: 800px;
+}
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.btn-group button {
+  margin: 0.5rem;
+}
+
+.features {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+.feature-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.feature-grid .card {
+  width: 250px;
+}
+.about {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+}
+.fade-out {
+  animation: fadeOut 0.4s forwards;
+}
+@keyframes fadeOut {
+  from {opacity: 1;}
+  to {opacity: 0; transform: scale(0.98);}
+}
+body {
+  background: linear-gradient(120deg, #89f7fe, #66a6ff, #8ec5fc, #e0c3fc);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Course grid */
+.course-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+}
+
+.course-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 1.5rem;
+  width: 250px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.course-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+.course-card h4 {
+  margin-bottom: 0.3rem;
+  color: var(--primary);
+}
+
+/* Scroll animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(15px);
+  animation: fadeIn 0.7s ease forwards;
+}
+/* Course Cards */
+.course-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.course-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 1.5rem;
+  width: 260px;
+  text-align: center;
+  color: var(--text);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+.course-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+.course-card h4 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+/* Modal Popup */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.5s ease;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  max-width: 400px;
+  padding: 2rem;
+  border-radius: 20px;
+  color: var(--text);
+  animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from {transform: translateY(20px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+.close-btn {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text);
+}
+.close-btn:hover {
+  color: var(--primary);
+}
+
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab, #667eea, #764ba2);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Filter Section */
+.filter-section select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  margin: 1rem 0;
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text);
+  backdrop-filter: blur(10px);
+}
+
+/* Course Cards */
+.course-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+}
+
+.course-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 1.5rem;
+  width: 270px;
+  text-align: center;
+  color: var(--text);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+.course-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 200, 255, 0.7);
+}
+.course-card h4 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+/* Modal */
+.modal-content {
+  max-width: 400px;
+  padding: 2rem;
+  border-radius: 20px;
+  color: var(--text);
+  animation: slideUp 0.4s ease;
+}
+
+/* Issue Form */
+.issue-section form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 1rem auto;
+  gap: 1rem;
+}
+
+.issue-section input, .issue-section textarea {
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: none;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--text);
+  outline: none;
+}
+
+.issue-section textarea {
+  height: 100px;
+  resize: none;
+}
+
+.issue-section button {
+  background: var(--primary);
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.issue-section button:hover {
+  background: #0056b3;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.7);
+}
+.timetable {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
+.timetable table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.timetable th, .timetable td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.timetable th {
+  background: rgba(0, 123, 255, 0.3);
+  color: white;
+}
+
+.timetable td {
+  color: var(--text);
+}
+
+/* Book Issue Section */
+#bookSelect {
+  margin-top: 10px;
+}
+
+#issuedBooks li {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 5px;
+  list-style: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+.approve-btn, .reject-btn {
+  padding: 6px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: white;
+}
+.approve-btn {
+  background: #28a745;
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.7);
+}
+.reject-btn {
+  background: #dc3545;
+  box-shadow: 0 0 10px rgba(220, 53, 69, 0.7);
+}
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.profile-card {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 280px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+.profile-card img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 3px solid rgba(255,255,255,0.5);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 900px;
+}
+
+.card {
+  padding: 1.5rem;
+  border-radius: 20px;
+  text-align: left;
+  min-height: 220px;
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+#dashboardCourses li, #dashboardBooks li {
+  list-style: none;
+  background: rgba(255,255,255,0.1);
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+#dashboardTimetable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#dashboardTimetable th, #dashboardTimetable td {
+  padding: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+#dashboardTimetable th {
+  background: rgba(0,123,255,0.3);
+  color: white;
+}

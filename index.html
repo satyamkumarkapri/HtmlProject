@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+
+  <link rel="stylesheet" href="login.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+
+  <!-- 🔥 Stylish Gradient Text + Animation -->
+  <style>
+      .welcome-title {
+          text-align: center;
+          font-size: 32px;
+          font-weight: 700;
+          margin-top: 10px;
+          background: linear-gradient(45deg, #3a7bd5, #00d2ff);
+          background-clip: text;
+          -webkit-background-clip: text;
+          color: transparent;
+          animation: fadeIn 1s ease-out;
+      }
+
+      @keyframes fadeIn {
+          0% { opacity: 0; transform: translateY(-10px); }
+          100% { opacity: 1; transform: translateY(0); }
+      }
+  </style>
+</head>
+
+<body>
+
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<div class="container fade-in">
+
+  <!-- LOGIN BOX -->
+  <div class="glass-card slide-down" id="loginBox">
+
+      <!-- ⭐ New Gradient Welcome Text -->
+      <h1 class="welcome-title">Welcome</h1>
+
+      <h2>Login</h2>
+
+      <input id="loginEmail" type="email" placeholder="Email" required />
+      <input id="loginPass" type="password" placeholder="Password" required />
+
+      <button id="loginBtn" onclick="login()">Login</button>
+
+      <div class="links">
+        <a onclick="openCreateEmail()">Create Account</a>
+        <a onclick="openForgot()">Forgot Password?</a>
+      </div>
+  </div>
+
+  <!-- CREATE ACCOUNT EMAIL STEP -->
+  <div class="glass-card hidden fade-in" id="createEmailBox">
+      <h3>Create Account</h3>
+
+      <lottie-player src="https://assets7.lottiefiles.com/packages/lf20_touohxv0.json"
+        background="transparent" speed="1"
+        style="width:150px;height:150px;margin:auto;"
+        autoplay>
+      </lottie-player>
+
+      <input id="createEmail" type="email" placeholder="Enter Email" />
+      <button onclick="sendCreateOTP()">Send OTP</button>
+  </div>
+
+  <!-- OTP BOX -->
+  <div class="glass-card hidden fade-in" id="otpBox">
+      <h3>Email Verification</h3>
+
+      <lottie-player src="https://assets9.lottiefiles.com/packages/lf20_xlmz9xwm.json"
+        background="transparent" speed="1"
+        style="width:150px;height:150px;margin:auto;"
+        autoplay>
+      </lottie-player>
+
+      <p id="otpMsg">OTP sent to your email</p>
+
+      <div class="otp-box">
+          <input maxlength="1" class="otpInput" />
+          <input maxlength="1" class="otpInput" />
+          <input maxlength="1" class="otpInput" />
+          <input maxlength="1" class="otpInput" />
+      </div>
+
+      <p class="resend" onclick="resendOTP()">Resend OTP</p>
+      <button onclick="verifyOTP()">Verify OTP</button>
+  </div>
+
+  <div id="toast"></div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

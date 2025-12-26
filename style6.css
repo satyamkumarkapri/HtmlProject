@@ -1,0 +1,74 @@
+/* Basic Layout */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #222, #555);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin: 0;
+}
+
+.container {
+  width: 380px;
+  padding: 25px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* Input Fields */
+.input-box input,
+.input-box select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  outline: none;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ffdb4d;
+  transform: translateY(-2px);
+}
+
+/* Greeting Box */
+.greeting {
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.15);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease;
+}
+
+/* Animation Trigger Class */
+.greeting.show {
+  opacity: 1;
+  transform: translateY(0);
+}

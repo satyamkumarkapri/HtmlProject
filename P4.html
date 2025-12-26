@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Themed Layout Upgrade</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header glass">
+    <h1>Themed UI</h1>
+
+    <nav class="nav">
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul id="navList">
+            <li><a onclick="navigate('home')">Home</a></li>
+            <li><a onclick="navigate('about')">About</a></li>
+            <li><a onclick="navigate('features')">Features</a></li>
+        </ul>
+    </nav>
+
+    <select id="themeSelect" onchange="changeTheme(this.value)">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+        <option value="cyberpunk">Cyberpunk</option>
+    </select>
+</header>
+
+<main class="container">
+    <section id="home" class="card glass active">
+        <h2>Welcome</h2>
+        <p>Experience smooth animated themes with neon colors and beautiful glassmorphism.</p>
+    </section>
+
+    <section id="about" class="card glass">
+        <h2>About</h2>
+        <p>This project uses SCSS, CSS variables, mixins, and theming structure.</p>
+    </section>
+
+    <section id="features" class="card glass">
+        <h2>Features</h2>
+        <ul>
+            <li>Animated Theme Switch</li>
+            <li>Multiple Color Schemes</li>
+            <li>Glassmorphism UI</li>
+            <li>Responsive CSS Grid + Navbar</li>
+        </ul>
+    </section>
+</main>
+
+<script src="script4.js"></script>
+</body>
+</html>

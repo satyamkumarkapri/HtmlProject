@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Bookstore</title>
+    <link rel="stylesheet" href="styles8.css">
+</head>
+
+<body class="light">
+
+<header class="header glass cyber-glow">
+    <h1 class="glitch" data-text="BOOKSTORE">BOOKSTORE</h1>
+
+    <div class="cart-icon" onclick="openCartModal()">
+        🛒 <span id="cartCount">0</span>
+    </div>
+
+    <select id="themeSelect" onchange="changeTheme(this.value)">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="cyberpunk">Cyberpunk</option>
+    </select>
+</header>
+
+<!-- Toolbar -->
+<div class="toolbar glass">
+    <input type="text" id="searchInput" placeholder="Search books...">
+
+    <select id="genreFilter">
+        <option value="all">All Genres</option>
+        <option value="fiction">Fiction</option>
+        <option value="fantasy">Fantasy</option>
+        <option value="sci-fi">Sci-Fi</option>
+        <option value="self-help">Self Help</option>
+        <option value="history">History</option>
+    </select>
+
+    <!-- Price Slider -->
+    <div class="price-slider">
+        <label>Max Price: ₹<span id="priceValue">2000</span></label>
+        <input type="range" id="priceSlider" min="100" max="2000" step="50">
+    </div>
+
+    <select id="sortSelect">
+        <option value="none">Sort</option>
+        <option value="az">A–Z</option>
+        <option value="price-low">Price Low → High</option>
+    </select>
+</div>
+
+<!-- Product Grid -->
+<main class="grid" id="productGrid"></main>
+
+<!-- Pagination -->
+<div class="pagination">
+    <button id="prevBtn" onclick="prevPage()">← Previous</button>
+    <span id="pageIndicator"></span>
+    <button id="nextBtn" onclick="nextPage()">Next →</button>
+</div>
+
+<!-- Product Details Modal -->
+<div class="modal hidden" id="productModal">
+    <div class="modal-content glass cyber-border">
+        <span class="close" onclick="closeProductModal()">✖</span>
+        <img id="modalImg">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <p class="price">Price: ₹<span id="modalPrice"></span></p>
+        <button class="btn" onclick="addToCart(modalProductId)">Add to Cart</button>
+        <button class="wishlist-btn" onclick="toggleWishlist(modalProductId)">❤️ Wishlist</button>
+    </div>
+</div>
+
+<!-- Cart Modal -->
+<div class="modal hidden" id="cartModal">
+    <div class="modal-content glass cyber-border">
+        <span class="close" onclick="closeCartModal()">✖</span>
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+    </div>
+</div>
+
+<script src="script8.js"></script>
+</body>
+</html>

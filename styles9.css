@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    background: #eef3ff;
+    font-family: Arial, sans-serif;
+    transition: 0.3s ease;
+}
+
+body.dark {
+    background: #1c1c1c;
+    color: white;
+}
+
+header {
+    background: #007bff;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    font-size: 28px;
+}
+
+#darkToggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.main-layout {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: white;
+    padding: 20px;
+    border-right: 3px solid #ddd;
+    height: 100vh;
+    overflow-y: auto;
+}
+body.dark .sidebar { background: #2c2c2c; }
+
+.sidebar li {
+    padding: 10px;
+    margin: 6px 0;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+body.dark .sidebar li {
+    background: #3a3a3a;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Map */
+#map {
+    height: 350px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* Destinations Grid */
+.destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+body.dark .card {
+    background: #2d2d2d;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.load-more-btn {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Trip Planner */
+.planner {
+    margin-top: 20px;
+}
+.planner input {
+    padding: 10px;
+    width: 60%;
+}
+.planner button {
+    padding: 10px 12px;
+}
+.planner ul li {
+    background: #daf1ff;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.delete-trip {
+    cursor: pointer;
+    color: red;
+}
+
+/* Flight */
+.flight-box input {
+    padding: 10px;
+    margin-right: 10px;
+}
+.flight-box button {
+    padding: 10px 15px;
+}

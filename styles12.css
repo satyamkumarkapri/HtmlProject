@@ -1,0 +1,201 @@
+/* ------------------------ THEME ------------------------ */
+:root {
+    --bg: #dfe6e9;
+    --text: #111;
+    --glass: rgba(255,255,255,0.25);
+    --border: rgba(255,255,255,0.4);
+}
+
+body.dark {
+    --bg: #0f0f0f;
+    --text: #fff;
+    --glass: rgba(255,255,255,0.08);
+    --border: rgba(255,255,255,0.1);
+}
+
+/* ------------------------ GLOBAL ------------------------ */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    margin: 10px 0;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ------------------------ GLASS EFFECT ------------------------ */
+.glass {
+    backdrop-filter: blur(20px);
+    background: var(--glass);
+    border: 1px solid var(--border);
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+    border-radius: 16px;
+}
+
+/* ------------------------ HEADER ------------------------ */
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+}
+
+header nav a {
+    margin: 0 12px;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--text);
+}
+
+header button {
+    padding: 10px;
+    border-radius: 50%;
+    background: #6c5ce7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ------------------------ SEARCH ------------------------ */
+.search {
+    width: 250px;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: none;
+    display: block;
+    margin: auto;
+}
+
+/* ------------------------ PRODUCTS GRID ------------------------ */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.product {
+    padding: 15px;
+    border-radius: 16px;
+    position: relative;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.product button {
+    width: 100%;
+    padding: 12px;
+    background: #6c5ce7;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product button:hover {
+    background: #5b4ad1;
+}
+
+/* Wishlist Heart */
+.heart {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.heart.liked {
+    color: #ff4757;
+}
+
+/* ------------------------ CART ------------------------ */
+.cart-box {
+    max-width: 450px;
+    margin: auto;
+    padding: 20px;
+}
+
+.cart-item {
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(108, 92, 231, 0.15);
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #6c5ce7;
+    border: none;
+    color: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* ------------------------ CHECKOUT ------------------------ */
+.checkout {
+    max-width: 400px;
+    text-align: center;
+    margin: 80px auto;
+    padding: 40px;
+}
+
+/* ------------------------ TOAST ------------------------ */
+#toastContainer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.toast {
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    background: #6c5ce7;
+    color: white;
+    animation: fadeOut 3s forwards;
+}
+
+@keyframes fadeOut {
+    0% {opacity: 1;}
+    80% {opacity: 1;}
+    100% {opacity: 0;}
+}
+
+/* ------------------------ FLY ANIMATION ------------------------ */
+.fly-img {
+    position: fixed;
+    width: 80px;
+    z-index: 9999;
+    transition: 1s ease-in-out;
+}
+
+/* ------------------------ ROUTING ------------------------ */
+section { display: none; }
+section.active { display: block; }

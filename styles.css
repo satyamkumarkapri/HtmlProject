@@ -1,0 +1,141 @@
+/* -------------------------------------------
+   SCSS VARIABLES
+-------------------------------------------- */
+/* Color theme maps */
+/* -------------------------------------------
+   MIXINS
+-------------------------------------------- */
+/* -------------------------------------------
+   THEME GENERATOR
+-------------------------------------------- */
+.light {
+  --bg: #f5f5f5;
+  --text: #222;
+  --glass: rgba(255, 255, 255, 0.4);
+}
+
+.dark {
+  --bg: #0f0f0f;
+  --text: #fff;
+  --glass: rgba(255, 255, 255, 0.1);
+}
+
+.blue {
+  --bg: #0d1b2a;
+  --text: #e0eaff;
+  --glass: rgba(77, 139, 255, 0.2);
+}
+
+.green {
+  --bg: #0b3d0b;
+  --text: #eaffea;
+  --glass: rgba(0, 255, 100, 0.2);
+}
+
+.cyberpunk {
+  --bg: #080014;
+  --text: #ff00f7;
+  --glass: rgba(0, 255, 255, 0.3);
+}
+
+/* -------------------------------------------
+   GLOBAL STYLES
+-------------------------------------------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  transition: background 0.6s ease, color 0.6s ease, box-shadow 0.6s ease;
+}
+
+/* -------------------------------------------
+   HEADER + NAVBAR (NESTED)
+-------------------------------------------- */
+.header {
+  padding: 16px;
+  margin: 10px;
+  border-radius: 14px;
+  -webkit-backdrop-filter: blur(20px);
+          backdrop-filter: blur(20px);
+  background: var(--glass);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.header select {
+  padding: 10px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+.header .nav ul {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+.header .nav ul li a {
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.header .nav ul li a:hover {
+  color: #6c5ce7;
+}
+.header .nav .menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Responsive Navbar */
+@media (max-width: 700px) {
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    padding: 10px;
+    background: var(--glass);
+    border-radius: 14px;
+  }
+  .nav .menu-toggle {
+    display: block;
+  }
+}
+/* -------------------------------------------
+   GRID LAYOUT
+-------------------------------------------- */
+.container {
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* -------------------------------------------
+   CARD COMPONENT
+-------------------------------------------- */
+.card {
+  padding: 16px;
+  border-radius: 14px;
+  -webkit-backdrop-filter: blur(20px);
+          backdrop-filter: blur(20px);
+  background: var(--glass);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+.card.active {
+  animation: fadeIn 1s ease;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}/*# sourceMappingURL=styles.css.map */
